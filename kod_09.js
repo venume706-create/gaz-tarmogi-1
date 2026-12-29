@@ -1,6 +1,6 @@
 
 'use strict';
-const BUILD = '2026.12.29 13:40';
+const BUILD = '2026.12.29 15:04';
 // ===== units.js =====
 const __m_units_js = (() => {
 // Ўлчов бирликлари: босим (этап 2, 1-банд).
@@ -56288,7 +56288,7 @@ const VIZ_CSS_RAW = `
 .gzviz .top{display:flex;align-items:center;gap:14px;padding:12px 20px;border-bottom:1px solid #1c3566;background:rgba(4,12,32,.7);position:sticky;top:0;z-index:60;backdrop-filter:blur(6px)}
 .gzviz .logo{width:40px;height:40px;border-radius:10px;background:linear-gradient(135deg,#19e3ff,#7a5cff);display:grid;place-items:center;font-weight:800;color:#041028;box-shadow:0 0 18px #19e3ff88}
 .gzviz .ttl b{font-size:18px;letter-spacing:.5px}.gzviz .ttl small{display:block;color:#7f9bd1;font-size:11px;letter-spacing:1px;text-transform:uppercase}
-.gzviz .top{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:16px}
+.gzviz .top{display:grid;grid-template-columns:minmax(max-content,1fr) minmax(0,auto) minmax(max-content,1fr);gap:16px}
 .gzviz .top .brand{display:flex;align-items:center;min-width:0}
 .gzviz .top .blogo{height:46px;width:auto;max-width:100%;display:block;object-fit:contain;filter:drop-shadow(0 2px 8px rgba(0,0,0,.45));user-select:none}
 .gzviz .top .mid{display:flex;align-items:center;gap:12px;justify-content:center;min-width:0;max-width:48vw}
@@ -56299,7 +56299,8 @@ const VIZ_CSS_RAW = `
 .gzviz .top .mid .ttl small{margin-top:4px;letter-spacing:1.6px;color:#e98a45;font-weight:600}
 .gzviz .top .rt{display:flex;align-items:center;gap:14px;justify-content:flex-end;min-width:0}
 @media (max-width:1100px){.gzviz .top{grid-template-columns:auto minmax(0,1fr)}.gzviz .top .mid{justify-content:flex-start;max-width:none}.gzviz .top .rt{grid-column:1/-1;justify-content:flex-start;flex-wrap:wrap}}
-@media (max-width:640px){.gzviz .top .blogo{height:34px}.gzviz .top .mid .gzemb{display:none}}
+@media (max-width:640px){.gzviz .top .blogo{height:34px}.gzviz .top .mid .gzemb{display:none}.gzviz .top .rt{flex-wrap:wrap}
+  .gzviz .top .mid .ttl b{flex-wrap:wrap;gap:4px 10px}}
 .gzviz .sp{flex:1}.gzviz .clock{font-size:22px;font-weight:700;color:#e8f1ff}.gzviz .clock small{display:block;font-size:11px;color:#7f9bd1;font-weight:400}
 .gzviz .btn{border:1px solid #2b4f92;background:linear-gradient(180deg,#10265a,#0a1a40);color:#dbe7ff;border-radius:10px;padding:9px 14px;font-weight:600;cursor:pointer}
 .gzviz .btn:hover{border-color:#19e3ff;box-shadow:0 0 12px #19e3ff55}.gzviz .btn.pri{background:linear-gradient(135deg,#13c9ff,#6c5cff);color:#041028;border:0}
@@ -56454,8 +56455,9 @@ const VIZ_CSS_RAW = `
 .gzviz .racts .btn.pri{grid-column:1/-1}
 .gzviz .hint{margin:12px 20px 0;border:1px dashed #2b4f92;border-radius:12px;padding:10px 14px;font-size:13px;color:#cfe0ff;background:rgba(19,201,255,.05)}
 .gzviz .hint b{color:#fff}
-@media (max-width:1100px){.gzviz .kpis{grid-template-columns:repeat(3,1fr)}.gzviz .main{grid-template-columns:1fr}.gzviz .shell{grid-template-columns:1fr}
+@media (max-width:1100px){.gzviz .kpis{grid-template-columns:repeat(3,1fr)}.gzviz .main,.gzviz .shell{grid-template-columns:minmax(0,1fr)}
   .gzviz .rail{position:static;max-height:none;min-height:0;border-right:0;border-bottom:1px solid #1c3566}.gzviz .top{flex-wrap:wrap}}
+@media (max-width:640px){.gzviz .grp{flex-wrap:wrap;padding-left:0;margin-left:0;border-left:0}}
 @media (prefers-reduced-motion:reduce){html:not(.anim) .gzviz .edge,html:not(.anim) .gzviz .nd,html:not(.anim) .gzviz .kpi,html:not(.anim) .gzviz .lbl,html:not(.anim) .gzviz .card,html:not(.anim) .gzviz .gflow,html:not(.anim) .gzviz .mapc::before,html:not(.anim) .gzviz .err .ecard,html:not(.anim) .gzviz .lane,html:not(.anim) .gzviz .pill,html:not(.anim) .gzviz .pill .bar,html:not(.anim) .gzviz .spin,html:not(.anim) .gzviz .wave{animation:none!important;opacity:1;stroke-dashoffset:0;transform:none}}
 .gzviz .ldx{position:relative;min-height:calc(100vh - 66px);overflow:hidden;display:grid;place-items:center;padding:20px}
 .gzviz .ldx-grid{position:absolute;left:-50%;right:-50%;bottom:-10%;height:70%;transform-origin:50% 100%;transform:perspective(600px) rotateX(62deg);opacity:.55;pointer-events:none;
@@ -56517,7 +56519,7 @@ const VIZ_CSS_RAW = `
 .gzviz .top{background:linear-gradient(180deg,rgba(18,28,44,.96),rgba(12,20,33,.96));backdrop-filter:none;border-bottom:1px solid rgba(120,160,220,.16)}
 .gzviz .logo{background:linear-gradient(135deg,#2f80ed,#16a3d8);color:#fff;box-shadow:0 2px 8px rgba(0,0,0,.35)}
 .gzviz .ttl small{color:#8ea3c2}
-.gzviz .clock{font-variant-numeric:tabular-nums}
+.gzviz .clock{font-variant-numeric:tabular-nums;white-space:nowrap}
 .gzviz .btn{background:linear-gradient(180deg,#1a2a42,#132036);border:1px solid rgba(120,160,220,.24);border-radius:8px;color:#e3ebf7}
 .gzviz .btn:hover{border-color:#5aa0ff;box-shadow:0 0 0 1px rgba(90,160,255,.25)}
 .gzviz .btn.pri{background:linear-gradient(180deg,#2f80ed,#1c64d6);color:#fff;border:1px solid #3b8cf5}
@@ -56550,7 +56552,9 @@ const VIZ_CSS_RAW = `
 
 ${OVDASH_CSS}
 .gzviz .mapx .mh{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;padding:14px 16px 10px;position:relative;z-index:3}
-.gzviz .mapx h2,.gzviz .mapx .sub,.gzviz .mapx .v3t{position:static}.gzviz .mapx h2{font-size:18px}.gzviz .mapx .sub{margin-top:4px}
+.gzviz .mapx h2,.gzviz .mapx .sub,.gzviz .mapx .v3t{position:static}.gzviz .mapx .v3t{flex:none}
+@media (max-width:640px){.gzviz .mapx .mh{flex-wrap:wrap}}
+.gzviz .mapx h2{font-size:18px}.gzviz .mapx .sub{margin-top:4px}
 .gzviz .mapx .scdslot{margin-top:0;flex:1;min-height:0;padding:0 10px 10px}.gzviz .mapx .scdslot .scd{height:100%!important}
 .gzviz .mapx .lscroll{margin-top:0;flex:1;max-height:none}.gzviz .mapx .lzoom{top:64px}
 
